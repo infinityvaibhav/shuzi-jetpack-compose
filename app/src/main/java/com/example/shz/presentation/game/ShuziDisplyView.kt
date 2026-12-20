@@ -64,7 +64,7 @@ fun ShuziDisplayView(
         elevation = CardDefaults.cardElevation(defaultElevation = 8.dp),
         modifier = Modifier
             .fillMaxWidth()
-            .height(320.dp)
+            .height(280.dp)
             .clip(RoundedCornerShape(24.dp))
     ) {
         Box(
