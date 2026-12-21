@@ -6,10 +6,7 @@ A Jetpack Compose Android application designed to help users learn and practice 
 
 Check out the game in action!
 
-<video src="media/ShuziGame.webm" width="600" controls="controls">
-  Your browser does not support the video tag.
-  <a href="media/ShuziGame.webm">Click here to view the video</a>.
-</video>
+![Shuzi Gameplay](media/ShuziGame.webm)
 
 *(If the video does not play inline on GitHub, you can view or download it directly from [media/ShuziGame.webm](media/ShuziGame.webm)).*
 
