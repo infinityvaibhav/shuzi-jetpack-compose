@@ -6,7 +6,7 @@ A Jetpack Compose Android application designed to help users learn and practice 
 
 Check out the game in action!
 
-![Shuzi Gameplay](media/ShuziGame.webm)
+https://github.com/user-attachments/assets/d1628c9f-529e-4411-a0ad-df2b1e2968cf
 
 *(If the video does not play inline on GitHub, you can view or download it directly from [media/ShuziGame.webm](media/ShuziGame.webm)).*
 
